@@ -31,6 +31,10 @@ classdef Provider < mag.mixin.SetGet
             manager = this.createManager("ResultsManager", @() mag.app.manage.ResultsManager());
         end
 
+        function manager = getHealthManager(this)
+            manager = this.createManager("HealthManager", @() mag.app.manage.HealthManager());
+        end
+
         function manager = getExportManager(this)
             manager = this.createManager("ExportManager", @() mag.app.manage.ExportManager(this.Mission));
         end

@@ -58,6 +58,11 @@ The app guides you through the workflow, one tab at a time:
 
 Use the toolbar to change mission, import a previously exported analysis, or report an issue.
 
+For HelioSwarm, the **Health** tab has an **Analyse health** button, a top-right
+overall summary and scrollable sections for individual checks. Summaries show
+`no issues`, `Issues found` or `N/A` and reset when the analysis changes.
+The checks are currently placeholders, so all summaries remain `N/A`.
+
 ### Scripting
 
 All functionality is available under the `mag` namespace; use tab-completion to explore it:

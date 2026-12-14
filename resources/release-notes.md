@@ -1,5 +1,6 @@
 ## App
 
+- (HelioSwarm) Add a scrollable Health dashboard with an Analyse health button and overall and per-section summaries; checks are placeholders and default to "N/A"
 - (IMAP) Remove "CDF" export format, as it could not work
 - Fix figure buttons being updated more than once after changing mission
 - Show an alert when exporting to the workspace or a MAT file fails

@@ -230,7 +230,7 @@ classdef (Sealed) DataVisualization < matlab.mixin.SetGet
 
             app.AnalysisManager = app.Provider.getAnalysisManager();
             app.ResultsManager = app.Provider.getResultsManager();
-            app.HealthManager = mag.app.manage.HealthManager();
+            app.HealthManager = app.Provider.getHealthManager();
             app.ExportManager = app.Provider.getExportManager();
             app.VisualizationManager = app.Provider.getVisualizationManager();
 
